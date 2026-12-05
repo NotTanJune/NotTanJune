@@ -12,6 +12,18 @@ I'm a Master of Science in Artificial Intelligence student at NTU Singapore, mos
 <table>
   <tr>
     <td width="38%" valign="top">
+      <a href="https://justbuildlah-40179986580.asia-southeast1.run.app"><img src="assets/projects/citepatch.jpg" alt="CitePatch AI citation audit and Before vs After proof" width="100%"></a>
+    </td>
+    <td width="62%" valign="top">
+      <a href="https://github.com/NotTanJune/citepatch"><b>CitePatch</b></a>
+      <br>
+      Paste any website URL to see where AI assistants skip your product, generate a grounded multi-file git patch, and verify Before vs After citation lift on 10 locked questions.
+      <br>
+      <sub>TypeScript · React · Hono · Gemini API · Cloud Run · <a href="https://justbuildlah-40179986580.asia-southeast1.run.app">live demo</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="38%" valign="top">
       <a href="https://github.com/NotTanJune/locator"><img src="assets/projects/locator.jpg" alt="locator terminal UI" width="100%"></a>
     </td>
     <td width="62%" valign="top">
