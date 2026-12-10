@@ -12,14 +12,14 @@ I'm a Master of Science in Artificial Intelligence student at NTU Singapore, mos
 <table>
   <tr>
     <td width="38%" valign="top">
-      <a href="https://github.com/NotTanJune/citepatch"><img src="assets/projects/citepatch.jpg" alt="CitePatch AI citation audit and Before vs After proof" width="100%"></a>
+      <a href="https://roomgraph-three.vercel.app"><img src="assets/projects/roomgraph.jpg" alt="RoomGraph measured 2D floorplan and interactive 3D room model" width="100%"></a>
     </td>
     <td width="62%" valign="top">
-      <a href="https://github.com/NotTanJune/citepatch"><b>CitePatch</b></a>
+      <a href="https://github.com/NotTanJune/RoomGraph"><b>RoomGraph</b></a>
       <br>
-      Paste any website URL to see where AI assistants skip your product, generate a grounded multi-file git patch, and verify Before vs After citation lift on 10 locked questions.
+      Drop 1–8 photos of any room to draft a measured 2D floorplan and interactive 3D model, rearrange furniture by hand or by asking in plain English, and render photoreal views. Runs client-side with your own Gemini API key.
       <br>
-      <sub>TypeScript · React · Hono · Gemini API · open source · self-hosted</sub>
+      <sub>TypeScript · React · Three.js · Gemini API · IndexedDB · <a href="https://roomgraph-three.vercel.app">live demo</a></sub>
     </td>
   </tr>
   <tr>
