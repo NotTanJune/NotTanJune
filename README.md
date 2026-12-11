@@ -78,11 +78,11 @@ I'm a Master of Science in Artificial Intelligence student at NTU Singapore, mos
 <!-- RECENT:START -->
 | Repo | What | Pushed |
 | --- | --- | --- |
+| [Portfolio](https://github.com/NotTanJune/Portfolio) | tanmaynargas.com | 10 Dec |
+| [RoomGraph](https://github.com/NotTanJune/RoomGraph) | Multi-photo AI room analyzer: 2D floorplan, interactive 3D model,… | 10 Dec |
 | [citepatch](https://github.com/NotTanJune/citepatch) | AI citation audit & patch agent powered by Gemini: finds where AI… | 6 Dec |
 | [locator](https://github.com/NotTanJune/locator) | Released v0.5.10 | 30 Nov |
 | [murmur](https://github.com/NotTanJune/murmur) | Push-to-talk dictation for macOS | 27 Nov |
-| [crack-detection](https://github.com/NotTanJune/crack-detection) | Machine vision project | 26 Nov |
-| [Portfolio](https://github.com/NotTanJune/Portfolio) | tanmaynargas.com | 26 Nov |
 <!-- RECENT:END -->
 
 <sub>Updated every day by a GitHub Action.</sub>
